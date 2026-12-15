@@ -14,5 +14,13 @@
     "description": "Ein cooles protfolio. Mit Animationen.",
     "type": "static",
     "createdAt": "2026-11-09T12:53:12.608926+00:00"
+  },
+  {
+    "slug": "goonen-by-paul",
+    "displayName": "Paul",
+    "github": null,
+    "description": "Eine demo Website um zu lernen, wie das internet funktioniert",
+    "type": "static",
+    "createdAt": "2026-12-15T09:32:10.94608+00:00"
   }
-]\n
+]
